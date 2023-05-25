@@ -24,14 +24,14 @@ p
 **drawn** S > C  
 [card]
 
-**turn** S > C
+**go** S > C
 
 **beaten** S > Cs
 
 
 # Steps
 1. Game cycle.  
-Server - calculates current player, sends 'turn'. Player - sends 'play'.
+Server - calculates current player, sends 'go'. Player - sends 'play'.
 1. Add actions.  
 Player may respond with 'play', 'take' (defender) or 'pass' (attacker) action. Broadcast this actions. Send 'turn' after 'take' or last 'pass'.
 1. Add cards.  
