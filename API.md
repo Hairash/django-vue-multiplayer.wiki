@@ -21,10 +21,8 @@ p1, p2, card
 **passed** S > Cs  
 p
 
-**drawn** S > C  
+**hand** S > C  
 [card]
-
-**go** S > C
 
 **beaten** S > Cs
 
